@@ -1,0 +1,26 @@
+Cuaderno
+
+Este proyecto usa AppFlowy Editor (`appflowy_editor`) bajo la Mozilla Public License 2.0.
+El código de AppFlowy Editor está disponible en:
+https://github.com/AppFlowy-IO/appflowy-editor
+
+La copia en `third_party/appflowy_editor` parte de la versión 6.2.0 e incluye
+el método `onFocusReceived` para compilar con Flutter 3.44, y un ajuste del
+auto-scroll móvil para que el editor no se congele al enfocar el cuerpo.
+
+Licencia MPL-2.0:
+https://mozilla.org/MPL/2.0/
+
+Este proyecto también incluye `keyboard_height_plugin` 0.1.5 (BSD-3-Clause),
+dependencia de AppFlowy Editor, en `third_party/keyboard_height_plugin`,
+con `compileSdkVersion` 36 para armar el APK de Android.
+
+Las tipografías de las notas vienen de Google Fonts
+(https://fonts.google.com) y se empaquetan bajo la SIL Open Font License 1.1:
+Source Sans 3, Source Serif 4, Source Code Pro, Inter, Nunito Sans,
+Atkinson Hyperlegible, IBM Plex Sans, Lora, Literata, Libre Baskerville,
+JetBrains Mono y Caveat.
+
+Los archivos de licencia están en `assets/fonts/OFL-*.txt`. La app muestra
+la atribución y el texto de cada licencia en Ajustes, y la versión junto
+con estas licencias en Acerca de.
